@@ -1,0 +1,6 @@
+Goal when activating Arch:
+Get a USB above 8GB or higher
+Download latest ISO from https://archlinux.org/download/
+Setup:
+-Time
+-Wifi
